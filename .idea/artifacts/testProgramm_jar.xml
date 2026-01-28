@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="testProgramm:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/testProgramm_jar</output-path>
+    <root id="archive" name="testProgramm.jar">
+      <element id="module-output" name="testProgramm" />
+    </root>
+  </artifact>
+</component>
